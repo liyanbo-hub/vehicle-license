@@ -1,44 +1,41 @@
 {
+  "schema": 2,
+  "payload": {
+    "revision": 34,
+    "generated_at": "2026-12-22T04:03:10Z",
+    "valid_until": "2027-01-26T04:03:10Z",
+    "builds": [
+      "3c6ab4c8abce2244d5b307667c5ab3b4fb322c20cf87e701de1178497ebd6102",
+      "01de2919cb2f8ffa03767c55be583877d791b440141ac3f88f923d976c19aa30",
+      "d9f8271990b2bf8df3a72a3b955461df760716d914257011131e3c73ab376303",
+      "4f71a36ef9669a8a61cea4f4a64d9569eed69bd1858a2ef4fc16bbe034960b6d",
+      "f87b0d5d4053af40d67b5bd5cd9c80f7649415002b22db996762dea62d5d8231",
+      "0ab59d415b277c3c74b7e7eb0c0b26b2720f8243363cee6d27dad3b304b61bb3",
+      "5128d462d1f94107d48c92f3431eeaaf67b7d92a557ea85c74566007eff808e3",
+      "44ef675ec2ea8bd8d432370ac5e303bcb576cbe80a4fd3ff3fe9576c50cd33ab"
+    ],
     "users": [
-        {
-            "name": "电脑1",
-            "device": "242190097730163",
-            "status": "active"
-        },
-        {
-            "name": "电脑2",
-            "device": "211365439264455",
-            "status": "active"
-        },
-         {
-            "name": "电脑4",
-            "device": "75519085022782",
-            "status": "active"
-        },
-         {
-            "name": "电脑5",
-            "device": "275816163426103",
-            "status": "active"
-        },
-         {
-            "name": "电脑6",
-            "device": "152107784455412",
-            "status": "active"
-        },
-        {
-            "name": "电脑7",
-            "device": "155334076469080",
-            "status": "active"
-        },
-           {
-            "name": "电脑8",
-            "device": "231447947480851",
-            "status": "active"
-        },
-        {
-            "name": "电脑3",
-            "device": "913186459079",
-            "status": "active"
-        }
+      {
+        "name": "zxy2",
+        "device": "142805872697849",
+        "status": "active"
+      },
+      {
+        "name": "x13yuan",
+        "device": "211365439264455",
+        "status": "active"
+      },
+      {
+        "name": "T14S zxy",
+        "device": "231447947480852",
+        "status": "active"
+      },
+      {
+        "name": "chaoji",
+        "device": "242190097730163",
+        "status": "active"
+      }
     ]
+  },
+  "signature": "QfcSfdCcSm77fGHIx/QKP1kGWDALdbXS4NugpkRFQHaoKc2RLC6exRU8qtSfCPUJuZJmx+IqtgXX4gtsa15dCQ=="
 }
