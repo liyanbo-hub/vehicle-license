@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "payload": {
-    "revision": 37,
-    "generated_at": "2026-12-22T04:56:10Z",
-    "valid_until": "2027-01-26T04:56:10Z",
+    "revision": 38,
+    "generated_at": "2026-12-22T04:59:17Z",
+    "valid_until": "2027-01-26T04:59:17Z",
     "builds": [
       "3c6ab4c8abce2244d5b307667c5ab3b4fb322c20cf87e701de1178497ebd6102",
       "01de2919cb2f8ffa03767c55be583877d791b440141ac3f88f923d976c19aa30",
@@ -40,5 +40,5 @@
       }
     ]
   },
-  "signature": "WrD67j/k+2AOwDdzDAcpuj8kMiz58Drwt/NnWWKQsrSUqDptXPapoMF/Mveird+buGOEA33H/6ChoHosTFDuCg=="
+  "signature": "QjSkEJeFSpIsHzucS498K8rRT8VDwBk/GTusGPeP1FXIPWv59PH7B8YU8itQn8nB4FstIABS2powRkLrpNCWCQ=="
 }
