@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "payload": {
-    "revision": 40,
-    "generated_at": "2026-12-23T15:48:20Z",
-    "valid_until": "2027-01-27T15:48:20Z",
+    "revision": 41,
+    "generated_at": "2026-12-23T16:06:32Z",
+    "valid_until": "2027-01-27T16:06:32Z",
     "builds": [
       "3c6ab4c8abce2244d5b307667c5ab3b4fb322c20cf87e701de1178497ebd6102",
       "01de2919cb2f8ffa03767c55be583877d791b440141ac3f88f923d976c19aa30",
@@ -17,7 +17,8 @@
       "215779865790f2eba82740a5555de5abc22c26edc44fb5b3aee44648a3ce228b",
       "fcda559ef5c97a034cab01f9ad3e1b40f87b12c921926af330c74ca039400e2d",
       "395917b3721fcabf45e177cce1065f230b845e6d9854a367455fc56b2b24e7dc",
-      "fedb72e6086e532c54fa755bdd17b55bf892928922a425c9f7e4612739c8c307"
+      "fedb72e6086e532c54fa755bdd17b55bf892928922a425c9f7e4612739c8c307",
+      "218e40fd2542823778d584a93cf222812ddc2682d4bf589044074f0d3acb2932"
     ],
     "users": [
       {
@@ -42,5 +43,5 @@
       }
     ]
   },
-  "signature": "hz8I0ru5kZkm/Qt4ICjct+a7yDG/T9z7Yo1DKGNemCNTTu9HHmZqNa/6YUImAZb37nGe2/yFjflEO2jE/4D9Cw=="
+  "signature": "39u4JHtGhuB8Vw/ju/zcPvvl+GY7z2TyPkLCo/x9oFSxvPIPe7kxOwTcqXc4LwrnEiqibWPsuMqRweLoe4EUBw=="
 }
