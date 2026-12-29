@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "payload": {
-    "revision": 42,
-    "generated_at": "2026-12-29T06:11:59Z",
-    "valid_until": "2027-02-02T06:11:59Z",
+    "revision": 43,
+    "generated_at": "2026-12-29T08:44:35Z",
+    "valid_until": "2027-02-02T08:44:35Z",
     "builds": [
       "3c6ab4c8abce2244d5b307667c5ab3b4fb322c20cf87e701de1178497ebd6102",
       "01de2919cb2f8ffa03767c55be583877d791b440141ac3f88f923d976c19aa30",
@@ -45,8 +45,13 @@
         "name": "chaoji",
         "device": "242190097730163",
         "status": "active"
+      },
+      {
+        "name": "tt14",
+        "device": "249307705888983",
+        "status": "active"
       }
     ]
   },
-  "signature": "bCb1U2E8/tkBUbXMRflz4oLqRQC9fj0aEqFpmgO+HvJJdGYa3nrIJBzEa1YF1N52c/1Lw6YYJfSKrYrhFS0BAw=="
+  "signature": "8KGmt9OuKZojCe2dzzIgTIy9JtrMnfJ94fj9O0bJKkivrRYSVkZrF3OpIBrqeErOVsxVpHP756k/MwsoIHkBAg=="
 }
