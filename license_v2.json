@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "payload": {
-    "revision": 44,
-    "generated_at": "2026-12-30T01:08:17Z",
-    "valid_until": "2027-02-03T01:08:17Z",
+    "revision": 45,
+    "generated_at": "2026-12-30T07:15:17Z",
+    "valid_until": "2027-02-03T07:15:17Z",
     "builds": [
       "3c6ab4c8abce2244d5b307667c5ab3b4fb322c20cf87e701de1178497ebd6102",
       "01de2919cb2f8ffa03767c55be583877d791b440141ac3f88f923d976c19aa30",
@@ -37,6 +37,11 @@
         "status": "active"
       },
       {
+        "name": "l14",
+        "device": "220669439203222",
+        "status": "active"
+      },
+      {
         "name": "T14S zxy",
         "device": "231447947480852",
         "status": "active"
@@ -53,5 +58,5 @@
       }
     ]
   },
-  "signature": "nR+vgUlIFrl2MJS7g4PNvoGBrHvkkV5z3DP2s0o8k6Yl143Xj1bqJ3J0J1BZJNhOxy6FIrzkOz2Yqb4Fb1tcDw=="
+  "signature": "4VJvMeXfR9Bz5mKvR/peUzHigRCoAGrYWBbrin9GgB7dBoH1LMDYSL3idnBueEkOU4lNl81dydxcrlpuHFc5BQ=="
 }
